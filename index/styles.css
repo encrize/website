@@ -1,4 +1,3 @@
-/* encrize.vip — a plain dark homepage. No web fonts. */
 :root{
 	color-scheme:dark;
 	--bg:#1e1b22; --box:#27232d;
@@ -22,7 +21,6 @@ code{font-size:.92em;background:var(--box);padding:1px 5px}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:12px;top:12px;background:var(--box);padding:8px 12px;z-index:9}
 
-/* header */
 .site-header{border-bottom:1px dotted var(--line)}
 .header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;max-width:760px;margin:0 auto;padding:14px 20px}
 .brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none}
@@ -33,7 +31,6 @@ code{font-size:.92em;background:var(--box);padding:1px 5px}
 .icon-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .icon-btn svg.icon-current{fill:currentColor;stroke:none}
 
-/* top of page: picture column on the left, text on the right */
 .hero{padding:32px 0 8px}
 .hero-grid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;align-items:start}
 .hero-side{order:-1;display:flex;flex-direction:column;gap:18px;min-width:0}
@@ -54,7 +51,6 @@ code{font-size:.92em;background:var(--box);padding:1px 5px}
 .latest-label{margin-right:8px;color:var(--pink)}
 #latest-post-date{color:var(--muted)}
 
-/* now playing */
 .music-card{position:relative;display:flex;align-items:center;gap:12px;margin-top:22px;padding:10px;border:1px dashed var(--line)}
 .music-cover-wrap{position:relative;flex:none;width:56px;height:56px;background:var(--box)}
 .music-cover{position:relative;display:block;width:100%;height:100%;object-fit:cover;opacity:0}
@@ -69,7 +65,6 @@ code{font-size:.92em;background:var(--box);padding:1px 5px}
 .music-arrow{display:none}
 .music-card.is-loading .music-title,.music-card.is-loading .music-artist{color:var(--muted)}
 
-/* sections */
 section{padding:34px 0;border-top:1px dotted var(--line)}
 .hero{border-top:0}
 .no-top-border{border-top:0}
@@ -81,7 +76,6 @@ section{padding:34px 0;border-top:1px dotted var(--line)}
 .grid{display:grid;gap:18px}
 .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
 
-/* projects: a plain list */
 .projects{display:block}
 .pcard{position:relative;padding:16px 0;border-bottom:1px dotted var(--line)}
 .pcard:last-child{border-bottom:0}
@@ -99,7 +93,6 @@ section{padding:34px 0;border-top:1px dotted var(--line)}
 .tag:not(:last-child)::after{content:",";margin-right:.5em}
 .pcard-cta{font-size:12px;color:var(--pink)}
 
-/* screenshots */
 .shots,.pshot{position:relative;z-index:4;margin-top:12px;border:1px solid var(--line);background:#141218;overflow:hidden}
 .shots{aspect-ratio:16/10}
 .pshot{display:grid;aspect-ratio:78/30}
@@ -120,7 +113,6 @@ section{padding:34px 0;border-top:1px dotted var(--line)}
 .shots__dots button::before{content:"";width:7px;height:7px;background:#fff6}
 .shots__dots button[aria-current="true"]::before{background:var(--pink)}
 
-/* focus, github stats, facts */
 .kicker{font-size:12px;color:var(--pink)}
 .card-links{display:flex;gap:16px;margin-top:12px}
 .focus-card{padding:14px;border:1px dashed var(--line)}
@@ -151,7 +143,6 @@ section{padding:34px 0;border-top:1px dotted var(--line)}
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes slide{to{transform:translateX(-50%)}}
 
-/* devices */
 .devices-panel{border:1px dashed var(--line)}
 .devices-panel-head{display:flex;justify-content:space-between;gap:16px;padding:10px 14px;border-bottom:1px dotted var(--line);font-size:12px}
 .devices-sync{color:var(--muted);text-align:right}
@@ -178,7 +169,6 @@ section{padding:34px 0;border-top:1px dotted var(--line)}
 .device-skeleton span{flex:1;height:8px;background:var(--box)}
 .devices-noscript{margin-top:10px;font-size:12px;color:var(--muted)}
 
-/* contact, security, footer */
 .contact-col{display:flex;flex-direction:column;gap:14px}
 .contact-list a{display:flex;flex-wrap:wrap;gap:0 12px;padding:5px 0;text-decoration:none}
 .contact-list .label{min-width:130px;color:var(--muted)}
@@ -202,8 +192,6 @@ footer{padding:20px 0 40px;border-top:1px dotted var(--line)}
 	*{animation:none!important;transition:none!important}
 }
 
-
-/* ===== gentle visual polish: keep the original personal-site feel ===== */
 :root{
 	--bg:#1b1820;
 	--box:#25212c;
@@ -217,7 +205,6 @@ footer{padding:20px 0 40px;border-top:1px dotted var(--line)}
 	--surface-soft:rgba(217,154,203,.045);
 }
 
-/* A little more depth, without turning the page into a glossy dashboard */
 body{
 	background:
 		radial-gradient(ellipse at 50% 0%,rgba(115,82,133,.10),transparent 560px),
@@ -240,7 +227,6 @@ body{
 .site-nav a:hover,.icon-btn:hover{text-decoration:underline}
 .icon-btn{padding:5px}
 
-/* Hero: retain the image-and-text layout, give it a quiet frame */
 .hero{padding-top:38px;padding-bottom:18px}
 .hero-grid{gap:30px}
 .hero-art{
@@ -265,7 +251,6 @@ body{
 }
 .latest{padding-top:2px}
 
-/* Small labels and section headings feel more deliberate */
 section{padding-top:38px;padding-bottom:38px}
 .section-head{margin-bottom:20px}
 .section-head h2{font-size:18px;letter-spacing:.01em}
@@ -274,7 +259,6 @@ section{padding-top:38px;padding-bottom:38px}
 .eyebrow,.kicker{letter-spacing:.045em}
 .prose{max-width:68ch}
 
-/* Music panel: keep the dashed, handmade look */
 .music-card{
 	padding:12px;
 	background:var(--surface-soft);
@@ -285,7 +269,6 @@ section{padding-top:38px;padding-bottom:38px}
 .music-fallback{color:var(--pink)}
 .music-meta{letter-spacing:.025em}
 
-/* Project list: gentle hover highlight, still a list rather than app cards */
 .pcard{
 	padding:17px 10px;
 	border-bottom:1px dotted var(--line);
@@ -303,7 +286,6 @@ section{padding-top:38px;padding-bottom:38px}
 .tag{line-height:1.8}
 .pcard-cta{letter-spacing:.02em}
 
-/* Media frames and controls */
 .shots,.pshot{
 	border-color:var(--line);
 	box-shadow:3px 3px 0 rgba(0,0,0,.14);
@@ -320,7 +302,6 @@ section{padding-top:38px;padding-bottom:38px}
 .shots__counter{border:1px solid var(--line)}
 .shots__dots button::before{border-radius:50%}
 
-/* Focus, devices and security: clearer grouping, same restrained borders */
 .focus-card,.security-card{
 	background:var(--surface-soft);
 	border-style:solid;
@@ -335,7 +316,6 @@ section{padding-top:38px;padding-bottom:38px}
 .device-progress-fill{min-width:2px}
 .device-tags{line-height:1.8}
 
-/* Contact rows become easier to scan without looking like modern buttons */
 .contact-list a{
 	padding:7px 8px;
 	border-bottom:1px dotted transparent;
@@ -348,7 +328,6 @@ section{padding-top:38px;padding-bottom:38px}
 footer{border-top:1px solid var(--line)}
 .footer-inner{line-height:1.8}
 
-/* Keyboard focus remains visible; motion stays subtle and optional */
 a,button{transition:color .15s ease,background-color .15s ease,border-color .15s ease}
 @media (max-width:640px){
 	.wrap{padding-left:18px;padding-right:18px}
@@ -362,8 +341,6 @@ a,button{transition:color .15s ease,background-color .15s ease,border-color .15s
 	*,*::before,*::after{transition:none!important}
 }
 
-
-/* ===== wider desktop layout ===== */
 .wrap{max-width:1040px}
 .header-inner{max-width:1040px}
 .hero-grid{grid-template-columns:260px minmax(0,1fr);gap:42px}
@@ -377,4 +354,8 @@ a,button{transition:color .15s ease,background-color .15s ease,border-color .15s
 	.wrap{padding-left:18px;padding-right:18px}
 	.hero-grid{grid-template-columns:minmax(0,1fr);gap:22px}
 	.hero-art{max-width:240px}
+}
+
+section:has(.contact-col) .section-head h2::before {
+	content: none;
 }
