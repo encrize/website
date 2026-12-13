@@ -231,12 +231,7 @@ body{
 	border-bottom:1px solid var(--line);
 }
 .brand{gap:10px;letter-spacing:.02em}
-.brand::before{
-	content:"";
-	width:7px;height:7px;flex:none;
-	background:var(--pink);
-	box-shadow:0 0 0 3px rgba(217,154,203,.12);
-}
+
 .site-nav{gap:5px 16px}
 .site-nav a,.icon-btn{
 	text-decoration:none;
